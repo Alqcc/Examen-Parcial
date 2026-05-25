@@ -1,0 +1,4 @@
+BRUCE: Sin complicaciones
+HULK:Taquicardia sostenida
+STEVE: Taquicardia sostenida
+TONY: Fatiga por esfuerzo
